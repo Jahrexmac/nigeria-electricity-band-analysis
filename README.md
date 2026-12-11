@@ -1,7 +1,7 @@
 # Why Do Some Nigerian Electricity Bands Get Steady Power While Others Don't?
 **An Empirical Analysis of Nigeria's 11 DisCos & Benin (BEDC) (2015–2025)**
 
-[![Open In Colab](https://colab.research.google.com/drive/13H9-b3Y3WPXEJtRQPjBuSRJG78fKOFxW#scrollTo=BXhrkGJj1jeg&printMode=true)
+https://colab.research.google.com/drive/13H9-b3Y3WPXEJtRQPjBuSRJG78fKOFxW#scrollTo=BXhrkGJj1jeg&printMode=true
 
 ## 📌 Project Overview
 Since the introduction of Service-Based Tariffs (Bands A–E), electricity supply across Nigeria has become sharply divided—with Band A feeders receiving 20+ hours daily while lower bands experience prolonged outages. 
